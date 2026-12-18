@@ -13,7 +13,7 @@
 
 ## 3. ໂຄງສ້າງໄຟລ໌ໃນ Repository
 - `README.md` — ຄຳອະທິບາຍໂປຣແກຣມ ແລະ ລິ້ງເອກະສານ
-- `docs/prompt-log.md` — ຕາຕະລາງບັນທຶກການໃຊ້ AI (Prompt Log)
+- `prompt-log.md` — ຕາຕະລາງບັນທຶກການໃຊ້ AI (Prompt Log)
 - `lib/main.dart`
 - `lib/models/emergency_models.dart`
 - `lib/screens/home_screen.dart`
@@ -23,6 +23,3 @@
 
 ## 4. ເອກະສານປະກອບ
 - Prompt Log: [prompt-log.md](prompt-log.md)
-
-## 5. ສະມາຊິກກຸ່ມ ແລະ ໜ້າທີ່
-- *(ຕື່ມຊື່ສະມາຊິກ ແລະ ໜ້າທີ່ໃຫ້ກົງກັບວິດີໂອແນະນຳກຸ່ມ)*
