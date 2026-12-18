@@ -3,7 +3,7 @@
 ແອັບພລິເຄຊັນ Flutter ສຳລັບຊ່ວຍເຫຼືອໃນຍາມສຸກເສີນ ໂດຍເນັ້ນການໃຊ້ງານໄວ, ກົດປຸ່ມດຽວເຂົ້າເຖິງຂໍ້ມູນສຸກເສີນ, ຊອກຫາໂຮງໝໍໃກ້ທີ່ສຸດ, ເບິ່ງແຜນທີ່, ແລະ ສົ່ງພິກັດໃຫ້ຍາດພີ່ນ້ອງໄດ້ຫຼາຍຄົນພ້ອມກັນ (ຮອງຮັບການໃຊ້ງານແບບ Offline ດ້ວຍ Basic Flutter Widgets).
 
 ## ເອກະສານປະກອບ
-- **Prompt Log:** [docs/prompt-log.md](docs/prompt-log.md)
+- **Prompt Log:** [docs/prompt-log.md](prompt-log.md)
 
 ## ໂຄງສ້າງ Source Code (`lib/`)
 - `lib/main.dart` — ຈຸດເລີ່ມຕົ້ນຂອງແອັບ
